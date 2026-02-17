@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Maison Dorée | Boulangerie & Pâtisserie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">La Maison Dorée</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">Notre Histoire</a></li>
+                <li><a href="#patisserie">Pâtisserie</a></li>
+                <li><a href="#boulangerie">Boulangerie</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">Boulangerie & Pâtisserie Artisanale</p>
+            <h1 class="hero-title">L'Art de la<br>Pâtisserie Française</h1>
+            <p class="hero-description">Depuis 1987, nous créons des moments de bonheur à travers nos créations artisanales, préparées chaque jour avec passion et savoir-faire.</p>
+            <a href="#patisserie" class="btn btn-primary">Découvrir</a>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-wrapper">
+                <svg viewBox="0 0 400 500" class="hero-illustration">
+                    <defs>
+                        <linearGradient id="croissantGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#D4A574"/>
+                            <stop offset="50%" style="stop-color:#C4956A"/>
+                            <stop offset="100%" style="stop-color:#B8865A"/>
+                        </linearGradient>
+                    </defs>
+                    <ellipse cx="200" cy="450" rx="150" ry="20" fill="#f5f0eb" opacity="0.5"/>
+                    <!-- Stylized croissant -->
+                    <path d="M100 280 Q150 200 200 220 Q250 200 300 280 Q280 320 200 350 Q120 320 100 280" fill="url(#croissantGold)"/>
+                    <path d="M120 285 Q160 230 200 245 Q240 230 280 285" fill="none" stroke="#A67B5B" stroke-width="2" opacity="0.5"/>
+                    <path d="M140 290 Q170 250 200 260 Q230 250 260 290" fill="none" stroke="#A67B5B" stroke-width="1.5" opacity="0.4"/>
+                    <!-- Decorative elements -->
+                    <circle cx="80" cy="150" r="3" fill="#D4A574" opacity="0.6"/>
+                    <circle cx="320" cy="180" r="4" fill="#D4A574" opacity="0.5"/>
+                    <circle cx="350" cy="350" r="2" fill="#D4A574" opacity="0.4"/>
+                    <circle cx="50" cy="380" r="3" fill="#D4A574" opacity="0.5"/>
+                </svg>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Défiler</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <svg viewBox="0 0 400 500" class="about-illustration">
+                            <rect x="50" y="50" width="300" height="400" rx="10" fill="#faf7f4"/>
+                            <!-- Baker illustration -->
+                            <circle cx="200" cy="180" r="60" fill="#f5ebe0"/>
+                            <ellipse cx="200" cy="350" rx="80" ry="100" fill="#fff"/>
+                            <rect x="140" y="120" width="120" height="30" rx="15" fill="#fff"/>
+                            <!-- Wheat decoration -->
+                            <g transform="translate(280, 100)">
+                                <path d="M0 80 Q10 40 0 0" fill="none" stroke="#D4A574" stroke-width="2"/>
+                                <ellipse cx="-8" cy="20" rx="8" ry="4" fill="#D4A574" transform="rotate(-30)"/>
+                                <ellipse cx="8" cy="30" rx="8" ry="4" fill="#D4A574" transform="rotate(30)"/>
+                                <ellipse cx="-8" cy="40" rx="8" ry="4" fill="#D4A574" transform="rotate(-30)"/>
+                                <ellipse cx="8" cy="50" rx="8" ry="4" fill="#D4A574" transform="rotate(30)"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">Notre Histoire</span>
+                    <h2 class="section-title">Une Tradition<br>Familiale</h2>
+                    <p class="about-text">Fondée en 1987 par Jean-Pierre Moreau, La Maison Dorée perpétue l'art de la boulangerie et pâtisserie française depuis trois générations.</p>
+                    <p class="about-text">Chaque matin, nos artisans façonnent avec amour croissants dorés, pains croustillants et pâtisseries raffinées, utilisant uniquement des ingrédients de première qualité.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <span class="feature-number">35+</span>
+                            <span class="feature-text">Années d'Excellence</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-number">100%</span>
+                            <span class="feature-text">Fait Maison</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-number">50+</span>
+                            <span class="feature-text">Créations Uniques</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patisserie Section -->
+    <section id="patisserie" class="products patisserie">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nos Créations</span>
+                <h2 class="section-title">Pâtisserie Fine</h2>
+                <p class="section-description">Des créations délicates qui éveillent les sens et enchantent les palais les plus exigeants.</p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Éclair -->
+                            <ellipse cx="150" cy="140" rx="100" ry="35" fill="#5D4037"/>
+                            <ellipse cx="150" cy="130" rx="95" ry="30" fill="#6D4C41"/>
+                            <rect x="60" y="145" width="180" height="40" rx="20" fill="#FFECB3"/>
+                            <ellipse cx="150" cy="125" rx="90" ry="25" fill="#4E342E"/>
+                            <!-- Chocolate drip -->
+                            <path d="M80 125 Q75 135 80 145" fill="#3E2723" opacity="0.7"/>
+                            <path d="M220 125 Q225 138 218 150" fill="#3E2723" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Éclair au Chocolat</h3>
+                        <p class="product-description">Pâte à choux croustillante, crème pâtissière au chocolat noir Valrhona</p>
+                        <span class="product-price">€4.50</span>
+                    </div>
+                </article>
+                <article class="product-card featured">
+                    <div class="product-badge">Signature</div>
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Paris-Brest -->
+                            <ellipse cx="150" cy="150" rx="90" ry="70" fill="#D7CCC8"/>
+                            <ellipse cx="150" cy="145" rx="85" ry="65" fill="#EFEBE9"/>
+                            <ellipse cx="150" cy="140" rx="80" ry="55" fill="#D4A574"/>
+                            <ellipse cx="150" cy="150" rx="40" ry="30" fill="#faf7f4"/>
+                            <!-- Praline cream -->
+                            <path d="M90 145 Q120 120 150 145 Q180 120 210 145" fill="#BCAAA4"/>
+                            <!-- Almonds -->
+                            <ellipse cx="100" cy="130" rx="8" ry="4" fill="#A1887F" transform="rotate(-20 100 130)"/>
+                            <ellipse cx="200" cy="135" rx="8" ry="4" fill="#A1887F" transform="rotate(25 200 135)"/>
+                            <ellipse cx="150" cy="115" rx="8" ry="4" fill="#A1887F"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Paris-Brest</h3>
+                        <p class="product-description">Couronne de pâte à choux, crème mousseline au praliné noisette</p>
+                        <span class="product-price">€6.80</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Tarte aux fruits -->
+                            <ellipse cx="150" cy="170" rx="100" ry="25" fill="#8D6E63"/>
+                            <ellipse cx="150" cy="160" rx="95" ry="40" fill="#FFECB3"/>
+                            <ellipse cx="150" cy="155" rx="90" ry="35" fill="#FFF8E1"/>
+                            <!-- Fruits -->
+                            <circle cx="110" cy="145" r="18" fill="#E57373"/>
+                            <circle cx="150" cy="140" r="18" fill="#E57373"/>
+                            <circle cx="190" cy="145" r="18" fill="#E57373"/>
+                            <circle cx="130" cy="160" r="15" fill="#81C784"/>
+                            <circle cx="170" cy="160" r="15" fill="#64B5F6"/>
+                            <!-- Glaze -->
+                            <ellipse cx="150" cy="150" rx="85" ry="30" fill="rgba(255,255,255,0.3)"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tarte aux Fruits</h3>
+                        <p class="product-description">Pâte sablée, crème d'amande, fruits frais de saison</p>
+                        <span class="product-price">€5.90</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Millefeuille -->
+                            <rect x="75" y="180" width="150" height="15" rx="2" fill="#D4A574"/>
+                            <rect x="75" y="155" width="150" height="20" fill="#FFF8E1"/>
+                            <rect x="75" y="140" width="150" height="12" rx="2" fill="#D4A574"/>
+                            <rect x="75" y="115" width="150" height="20" fill="#FFF8E1"/>
+                            <rect x="75" y="100" width="150" height="12" rx="2" fill="#D4A574"/>
+                            <!-- Icing -->
+                            <rect x="75" y="85" width="150" height="12" rx="2" fill="#FAFAFA"/>
+                            <!-- Chocolate lines -->
+                            <line x1="85" y1="91" x2="215" y2="91" stroke="#5D4037" stroke-width="2"/>
+                            <path d="M85 91 Q110 85 135 91 Q160 97 185 91 Q200 85 215 91" fill="none" stroke="#5D4037" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Millefeuille</h3>
+                        <p class="product-description">Feuilletage caramélisé, crème légère à la vanille de Madagascar</p>
+                        <span class="product-price">€5.50</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Macaron -->
+                            <ellipse cx="150" cy="155" rx="55" ry="20" fill="#F8BBD9"/>
+                            <ellipse cx="150" cy="140" rx="50" ry="30" fill="#F48FB1"/>
+                            <rect x="100" y="140" width="100" height="15" fill="#FFF8E1"/>
+                            <ellipse cx="150" cy="140" rx="50" ry="30" fill="#F48FB1"/>
+                            <!-- Texture -->
+                            <ellipse cx="150" cy="135" rx="45" ry="25" fill="none" stroke="#EC407A" stroke-width="1" opacity="0.3"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Macarons</h3>
+                        <p class="product-description">Coques légères, ganaches aux parfums variés - rose, pistache, chocolat</p>
+                        <span class="product-price">€2.20</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Tarte citron -->
+                            <ellipse cx="150" cy="170" rx="90" ry="22" fill="#8D6E63"/>
+                            <ellipse cx="150" cy="160" rx="85" ry="35" fill="#FFF59D"/>
+                            <ellipse cx="150" cy="155" rx="80" ry="30" fill="#FFEE58"/>
+                            <!-- Meringue peaks -->
+                            <path d="M90 145 Q100 110 110 145" fill="#FAFAFA"/>
+                            <path d="M120 145 Q130 100 140 145" fill="#FAFAFA"/>
+                            <path d="M150 145 Q160 95 170 145" fill="#FAFAFA"/>
+                            <path d="M180 145 Q190 100 200 145" fill="#FAFAFA"/>
+                            <!-- Torch marks -->
+                            <ellipse cx="130" cy="120" rx="5" ry="8" fill="#FFE082" opacity="0.7"/>
+                            <ellipse cx="160" cy="115" rx="5" ry="8" fill="#FFE082" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Tarte au Citron</h3>
+                        <p class="product-description">Crème citron de Menton onctueuse, meringue italienne torchée</p>
+                        <span class="product-price">€5.20</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Boulangerie Section -->
+    <section id="boulangerie" class="products boulangerie">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nos Pains</span>
+                <h2 class="section-title">Boulangerie Artisanale</h2>
+                <p class="section-description">Des pains pétris à la main, cuits au four à sole, pour une croûte dorée et une mie aérée.</p>
+            </div>
+            <div class="products-grid boulangerie-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Baguette -->
+                            <ellipse cx="150" cy="140" rx="120" ry="35" fill="#D4A574"/>
+                            <ellipse cx="150" cy="135" rx="115" ry="30" fill="#DEB887"/>
+                            <!-- Scores -->
+                            <path d="M60 130 Q80 120 100 135" fill="none" stroke="#C4956A" stroke-width="3"/>
+                            <path d="M110 130 Q130 118 150 135" fill="none" stroke="#C4956A" stroke-width="3"/>
+                            <path d="M160 130 Q180 118 200 135" fill="none" stroke="#C4956A" stroke-width="3"/>
+                            <path d="M210 130 Q230 120 250 135" fill="none" stroke="#C4956A" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Baguette Tradition</h3>
+                        <p class="product-description">Farine de tradition française, fermentation longue 24h</p>
+                        <span class="product-price">€1.40</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Croissant -->
+                            <path d="M60 160 Q100 100 150 120 Q200 100 240 160 Q200 180 150 170 Q100 180 60 160" fill="#D4A574"/>
+                            <path d="M70 155 Q105 105 150 122 Q195 105 230 155" fill="#DEB887"/>
+                            <path d="M85 150 Q115 115 150 128 Q185 115 215 150" fill="none" stroke="#C4956A" stroke-width="2" opacity="0.6"/>
+                            <path d="M100 145 Q125 120 150 130 Q175 120 200 145" fill="none" stroke="#C4956A" stroke-width="1.5" opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Croissant Pur Beurre</h3>
+                        <p class="product-description">Beurre AOP Charentes-Poitou, feuilletage artisanal</p>
+                        <span class="product-price">€1.80</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Pain de campagne -->
+                            <ellipse cx="150" cy="150" rx="80" ry="60" fill="#8B7355"/>
+                            <ellipse cx="150" cy="145" rx="75" ry="55" fill="#A08060"/>
+                            <ellipse cx="150" cy="140" rx="70" ry="50" fill="#B8956A"/>
+                            <!-- Flour dusting -->
+                            <ellipse cx="130" cy="130" rx="20" ry="15" fill="rgba(255,255,255,0.4)"/>
+                            <ellipse cx="170" cy="135" rx="15" ry="10" fill="rgba(255,255,255,0.3)"/>
+                            <!-- Score -->
+                            <path d="M100 140 Q150 110 200 140" fill="none" stroke="#6D5040" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pain de Campagne</h3>
+                        <p class="product-description">Mélange de farines, levain naturel, cuisson au feu de bois</p>
+                        <span class="product-price">€4.20</span>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-image">
+                        <svg viewBox="0 0 300 250" class="product-illustration">
+                            <rect width="300" height="250" fill="#faf7f4"/>
+                            <!-- Pain au chocolat -->
+                            <rect x="80" y="110" width="140" height="80" rx="10" fill="#D4A574"/>
+                            <rect x="85" y="115" width="130" height="70" rx="8" fill="#DEB887"/>
+                            <!-- Layers -->
+                            <line x1="90" y1="135" x2="210" y2="135" stroke="#C4956A" stroke-width="2" opacity="0.5"/>
+                            <line x1="90" y1="155" x2="210" y2="155" stroke="#C4956A" stroke-width="2" opacity="0.5"/>
+                            <!-- Chocolate -->
+                            <rect x="100" y="140" width="100" height="8" rx="2" fill="#5D4037"/>
+                            <rect x="100" y="160" width="100" height="8" rx="2" fill="#5D4037"/>
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pain au Chocolat</h3>
+                        <p class="product-description">Feuilletage doré, deux barres de chocolat noir 70%</p>
+                        <span class="product-price">€2.10</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote class="quote">
+                <svg class="quote-mark" width="60" height="60" viewBox="0 0 60 60">
+                    <path d="M10 35 Q10 20 25 20 L25 25 Q18 25 18 35 L25 35 L25 45 L10 45 Z M35 35 Q35 20 50 20 L50 25 Q43 25 43 35 L50 35 L50 45 L35 45 Z" fill="#D4A574" opacity="0.3"/>
+                </svg>
+                <p>"Le pain est la nourriture de l'âme, la pâtisserie en est la poésie."</p>
+                <cite>— Jean-Pierre Moreau, Fondateur</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Nous Trouver</span>
+                    <h2 class="section-title">Rendez-nous Visite</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>24 Rue du Faubourg Saint-Honoré<br>75008 Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <div>
+                                <h4>Horaires</h4>
+                                <p>Mardi - Samedi: 7h00 - 19h30<br>Dimanche: 7h00 - 13h00<br>Lundi: Fermé</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+33 1 42 65 89 12</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <h3>Nous Contacter</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Votre Nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Votre Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject">
+                                <option value="">Sujet de votre message</option>
+                                <option value="commande">Commande Spéciale</option>
+                                <option value="evenement">Événement / Mariage</option>
+                                <option value="info">Renseignement</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Votre Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">La Maison Dorée</span>
+                    <p>Boulangerie & Pâtisserie Artisanale depuis 1987</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 12c0-2.2 1.8-4 4-4s4 1.8 4 4c0 2.2-1.8 4-4 4"/>
+                            <path d="M12 16v5"/>
+                            <path d="M9 18l3-2"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Maison Dorée. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+<script>
+/**
+ * Iframe 元素高亮注入脚本
+ * 需要在目标网站中引入此脚本来支持跨域 iframe 高亮功能
+ *
+ * 使用方法：
+ * 1. 将此脚本添加到目标网站的 HTML 中
+ * 2. 或通过浏览器扩展、用户脚本等方式注入
+ */
+
+(function () {
+  "use strict";
+
+  // 检查是否在 iframe 中
+  if (window.self === window.top) {
+    return; // 不在 iframe 中，不执行
+  }
+
+  // 检查是否已经初始化过
+  if (window.__iframeHighlightInitialized) {
+    return;
+  }
+  window.__iframeHighlightInitialized = true;
+  console.log("Iframe 高亮脚本已加载");
+
+  // 创建高亮覆盖层
+  var overlay = document.createElement("div");
+  overlay.id = "iframe-highlight-overlay";
+  overlay.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100vw;\n    height: 100vh;\n    pointer-events: none;\n    z-index: 999999;\n    overflow: hidden;\n  ";
+
+  // 创建悬停高亮框（虚线边框）
+  var highlightBox = document.createElement("div");
+  highlightBox.id = "iframe-highlight-box";
+  highlightBox.style.cssText = "\n    position: absolute;\n    border: 2px dashed #007AFF;\n    background: rgba(0, 122, 255, 0.08);\n    pointer-events: none;\n    display: none;\n    transition: all 0.1s ease;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);\n    border-radius: 2px;\n  ";
+
+  // 创建选中节点的常驻高亮框（实线边框）
+  var selectedBox = document.createElement("div");
+  selectedBox.id = "iframe-selected-box";
+  selectedBox.style.cssText = "\n    position: absolute;\n    border: 2px solid #007AFF;\n    pointer-events: none;\n    display: none;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 8px rgba(255, 107, 53, 0.4);\n    border-radius: 2px;\n    z-index: 1000000;\n  ";
+
+  // 创建悬停标签显示
+  var tagLabel = document.createElement("div");
+  tagLabel.id = "iframe-tag-label";
+  tagLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 2px 6px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 2px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000001;\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);\n    font-weight: 500;\n  ";
+
+  // 创建选中节点标签
+  var selectedLabel = document.createElement("div");
+  selectedLabel.id = "iframe-selected-label";
+  selectedLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 3px 8px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 3px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000002;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);\n    font-weight: 600;\n  ";
+  overlay.appendChild(highlightBox);
+  overlay.appendChild(selectedBox);
+  overlay.appendChild(tagLabel);
+  overlay.appendChild(selectedLabel);
+  document.body.appendChild(overlay);
+
+  // 存储当前选中的元素
+  var selectedElement = null;
+  var highlightEnabled = false;
+
+  // 更新选中元素的高亮显示
+  function updateSelectedHighlight(element) {
+    console.log("updateSelectedHighlight called with:", element);
+    if (!element) {
+      selectedBox.style.display = "none";
+      selectedLabel.style.display = "none";
+      selectedElement = null;
+      console.log("Cleared selected highlight");
+      return;
+    }
+    selectedElement = element;
+    var rect = element.getBoundingClientRect();
+    console.log("Selected element rect:", rect);
+
+    // 更新选中高亮框位置
+    selectedBox.style.display = "block";
+    selectedBox.style.left = "".concat(rect.left - 2, "px");
+    selectedBox.style.top = "".concat(rect.top - 2, "px");
+    selectedBox.style.width = "".concat(rect.width + 4, "px");
+    selectedBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新选中标签位置和内容
+    selectedLabel.style.display = "block";
+    selectedLabel.textContent = "\u2713 <".concat(element.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 28;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 5) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    var labelWidth = selectedLabel.offsetWidth || 100; // 预估宽度
+    if (labelLeft + labelWidth > window.innerWidth - 10) {
+      labelLeft = window.innerWidth - labelWidth - 10;
+    }
+    selectedLabel.style.left = "".concat(Math.max(5, labelLeft), "px");
+    selectedLabel.style.top = "".concat(labelTop, "px");
+    console.log("Selected highlight positioned at:", {
+      left: selectedBox.style.left,
+      top: selectedBox.style.top,
+      width: selectedBox.style.width,
+      height: selectedBox.style.height
+    });
+  }
+  function getElementSelector(element) {
+    if (!(element instanceof Element)) throw new Error('Argument must be a DOM element');
+    var segments = [];
+    var current = element;
+    while (current !== document.documentElement) {
+      var selector = '';
+      // 优先检查唯一ID
+      if (current.id && document.querySelectorAll("#".concat(current.id)).length === 1) {
+        segments.unshift("#".concat(current.id));
+        break; // ID唯一，无需继续向上
+      }
+
+      // 生成类名选择器（取第一个有效类名）
+      var classes = Array.from(current.classList).filter(function (c) {
+        return !c.startsWith('js-');
+      });
+      var className = classes.length > 0 ? ".".concat(classes[0]) : '';
+
+      // 生成位置索引（nth-child）
+      var tag = current.tagName.toLowerCase();
+      if (!className) {
+        var siblings = Array.from(current.parentNode.children);
+        var index = siblings.findIndex(function (el) {
+          return el === current;
+        }) + 1;
+        selector = "".concat(tag, ":nth-child(").concat(index, ")");
+      } else {
+        selector = className;
+      }
+      segments.unshift(selector);
+      current = current.parentElement;
+    }
+
+    // 处理根元素
+    if (current === document.documentElement) {
+      segments.unshift('html');
+    }
+    return segments.join(' > ');
+  }
+
+  // 获取元素文本内容
+  function getElementText(element) {
+    var _element$textContent;
+    if (element.tagName === "INPUT") {
+      return element.value || element.placeholder || "";
+    }
+    if (element.tagName === "TEXTAREA") {
+      return element.value || element.placeholder || "";
+    }
+    var text = ((_element$textContent = element.textContent) === null || _element$textContent === void 0 ? void 0 : _element$textContent.trim()) || "";
+    return text.length > 50 ? text.substring(0, 50) + "..." : text;
+  }
+
+  // 获取元素属性信息
+  function getElementAttributes(element) {
+    var attrs = {};
+    for (var i = 0; i < element.attributes.length; i++) {
+      var attr = element.attributes[i];
+      attrs[attr.name] = attr.value;
+    }
+    return attrs;
+  }
+
+  // 鼠标悬停事件处理
+  function handleMouseOver(e) {
+    if (!highlightEnabled) return;
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免高亮 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 如果是已选中的元素，不显示悬停高亮
+    if (target === selectedElement) {
+      highlightBox.style.display = "none";
+      tagLabel.style.display = "none";
+      return;
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+
+    // 更新悬停高亮框位置
+    highlightBox.style.display = "block";
+    highlightBox.style.left = "".concat(rect.left - 2, "px");
+    highlightBox.style.top = "".concat(rect.top - 2, "px");
+    highlightBox.style.width = "".concat(rect.width + 4, "px");
+    highlightBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新标签位置和内容
+    tagLabel.style.display = "block";
+    tagLabel.textContent = "<".concat(target.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 22;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 0) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    if (labelLeft + tagLabel.offsetWidth > window.innerWidth) {
+      labelLeft = window.innerWidth - tagLabel.offsetWidth - 5;
+    }
+    tagLabel.style.left = "".concat(Math.max(0, labelLeft), "px");
+    tagLabel.style.top = "".concat(labelTop, "px");
+
+    // 发送消息到父窗口
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 鼠标离开事件处理
+  function handleMouseOut(e) {
+    if (!highlightEnabled) return;
+    var relatedTarget = e.relatedTarget;
+
+    // 如果鼠标移动到高亮相关元素上，不隐藏高亮
+    if (relatedTarget && (relatedTarget === highlightBox || relatedTarget === tagLabel || relatedTarget === overlay || relatedTarget === selectedBox || relatedTarget === selectedLabel)) {
+      return;
+    }
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: null,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 点击事件处理
+  function handleClick(e) {
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免处理 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 检查是否是交互元素，这些元素需要保留默认行为
+    var isInteractiveElement = ['input', 'textarea', 'select', 'button', 'a'].includes(target.tagName.toLowerCase());
+
+    // 如果高亮功能启用，对于非交互元素阻止默认行为和事件传播
+    if (highlightEnabled) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+    console.log("Element clicked:", {
+      tagName: target.tagName,
+      selector: selector,
+      rect: rect
+    });
+
+    // 立即更新选中高亮
+    updateSelectedHighlight(target);
+
+    // 隐藏悬停高亮，因为现在是选中状态
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-click",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 监听来自父窗口的消息
+  function handleParentMessage(event) {
+    console.log("Received message from parent:", event.data);
+    if (event.data.type === "iframe-highlight-toggle") {
+      var enabled = event.data.enabled;
+      console.log("Highlight toggle:", enabled);
+      if (enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "enable-iframe-highlight") {
+      console.log("Enable iframe highlight");
+      enableHighlight();
+    } else if (event.data.type === "disable-iframe-highlight") {
+      console.log("Disable iframe highlight");
+      disableHighlight();
+    } else if (event.data.type === "toggle-iframe-highlight") {
+      var _enabled = event.data.enabled !== undefined ? event.data.enabled : !highlightEnabled;
+      console.log("Toggle iframe highlight to:", _enabled);
+      if (_enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "update-selected-element") {
+      var selector = event.data.selector;
+      console.log("Update selected element with selector:", selector);
+      if (selector) {
+        try {
+          var element = document.querySelector(selector);
+          console.log("Found element by selector:", element);
+          updateSelectedHighlight(element);
+        } catch (error) {
+          console.warn("Failed to select element:", error);
+          updateSelectedHighlight(null);
+        }
+      } else {
+        updateSelectedHighlight(null);
+      }
+    } else if (event.data.type === "clear-selected-element") {
+      console.log("Clear selected element");
+      updateSelectedHighlight(null);
+    }
+  }
+
+  // 启用高亮功能
+  function enableHighlight() {
+    console.log("Enabling highlight");
+    document.addEventListener("mouseover", handleMouseOver, true);
+    document.addEventListener("mouseout", handleMouseOut, true);
+    document.addEventListener("click", handleClick, true);
+    highlightEnabled = true;
+    overlay.style.display = "block";
+  }
+
+  // 禁用高亮功能
+  function disableHighlight() {
+    console.log("Disabling highlight");
+    highlightEnabled = false;
+    // 保持事件监听器，但通过 highlightEnabled 变量控制行为
+    // 这样可以保留选中状态的显示
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    // 不隐藏 selectedBox 和 selectedLabel，保留选中状态
+  }
+
+  // 完全禁用高亮功能（移除所有监听器）
+  function fullyDisableHighlight() {
+    console.log("Fully disabling highlight");
+    highlightEnabled = false;
+    document.removeEventListener("mouseover", handleMouseOver, true);
+    document.removeEventListener("mouseout", handleMouseOut, true);
+    document.removeEventListener("click", handleClick, true);
+    overlay.style.display = "none";
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    selectedBox.style.display = "none";
+    selectedLabel.style.display = "none";
+  }
+
+  // 添加事件监听
+  enableHighlight();
+  window.addEventListener("message", handleParentMessage);
+
+  // 暴露全局函数供外部调用
+  window.__iframeHighlightControl = {
+    enable: enableHighlight,
+    disable: disableHighlight,
+    fullyDisable: fullyDisableHighlight,
+    isEnabled: function isEnabled() {
+      return highlightEnabled;
+    },
+    getSelectedElement: function getSelectedElement() {
+      return selectedElement;
+    },
+    updateSelected: updateSelectedHighlight,
+    // 通过消息发送开关控制
+    sendToggleMessage: function sendToggleMessage(enabled) {
+      window.parent.postMessage({
+        type: 'iframe-highlight-status',
+        enabled: enabled || highlightEnabled,
+        source: 'iframe-highlight-injector'
+      }, '*');
+    }
+  };
+
+  // 通知父窗口脚本已加载
+  try {
+    window.parent.postMessage({
+      type: "iframe-highlight-ready",
+      data: {
+        url: window.location.href,
+        userAgent: navigator.userAgent,
+        timestamp: Date.now()
+      },
+      source: "iframe-highlight-injector"
+    }, "*");
+  } catch (error) {
+    console.warn("无法发送就绪消息到父窗口:", error);
+  }
+
+  // 清理函数
+  window.__iframeHighlightCleanup = function () {
+    fullyDisableHighlight();
+    window.removeEventListener("message", handleParentMessage);
+    if (overlay.parentElement) {
+      overlay.parentElement.removeChild(overlay);
+    }
+    delete window.__iframeHighlightInitialized;
+    delete window.__iframeHighlightCleanup;
+  };
+})();
+
+</script>
+</body>
+</html>
